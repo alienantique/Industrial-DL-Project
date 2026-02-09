@@ -5,6 +5,7 @@ Alternative to tkinter for better performance
 """
 
 from flask import Flask, render_template, jsonify, request
+from flask_cors import CORS
 from pathlib import Path
 import cv2
 import numpy as np
@@ -15,6 +16,7 @@ import json
 from datetime import datetime
 
 app = Flask(__name__)
+CORS(app)
 
 # Configuration
 PROJECT_ROOT = Path(__file__).parent.parent
